@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Whiteboard by Wayan Gledy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Kalam:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===== EDITOR CHROME ===== -->
+
+    <nav class="sidebar-left">
+      <div class="sidebar-title">HALAMAN</div>
+      <ul class="page-list">
+        <li class="page-item active">Cover</li>
+        <li class="page-item">Tentang</li>
+        <li class="page-item">Proyek</li>
+        <li class="page-item">Tulisan</li>
+        <li class="page-item">Kontak</li>
+      </ul>
+      <div class="sidebar-title" style="margin-top:2.5rem;">ELEMEN</div>
+      <ul class="layer-list">
+        <li><span class="dot dot-yellow"></span> note-yellow</li>
+        <li><span class="dot dot-blue"></span> feature</li>
+        <li><span class="dot dot-purple"></span> note-purple</li>
+        <li><span class="dot dot-green"></span> note-green</li>
+        <li><span class="dot dot-red"></span> note-red</li>
+        <li><span class="dot dot-turquoise"></span> note-turquoise</li>
+        <li><span class="dot dot-orange"></span> note-orange</li>
+      </ul>
+    </nav>
+
+    <aside class="sidebar-right">
+      <div class="panel-tabs">
+        <span class="ptab active">DESAIN</span>
+        <span class="ptab">PROTOTIPE</span>
+        <span class="ptab">INSPEKSI</span>
+      </div>
+      <div class="panel-block">
+        <div class="panel-label">LATAR BELAKANG KANVAS</div>
+        <div class="panel-row"><span class="swatch swatch-bg"></span> E8E9EA</div>
+      </div>
+      <div class="panel-block">
+        <div class="panel-label">PIXEL GRID COLOR</div>
+        <div class="panel-row"><span class="swatch swatch-grid"></span> 0070E4 <span class="opacity">% 20</span></div>
+      </div>
+      <div class="panel-block">
+        <div class="panel-label">TENTANG PEMBUAT</div>
+        <p class="panel-text">Siswa SMK jurusan Rekayasa Perangkat Lunak &amp; Game Development. Suka bongkar-pasang sistem, dari save file game sampai APK.</p>
+      </div>
+    </aside>
+
+    <main class="board-frame">
+      <div class="board-viewport">
+        <section class="board">
+
+          <div class="board-row">
+            <div class="hero-text">
+              <h1 text-align="center">Profile Wayan Gledy</h1>
+              <div class="hero-underline"></div>
+            </div>
+          </div>
+
+          <div class="board-row">
+            <div class="note note-yellow rot-1">
+              <p>Lagi ngoprek reverse engineering file .wbax WorldBox 🧩</p>
+            </div>
+            <div class="note note-blue rot-2">
+              <p>Bangun map editor HTML — terrain generation + export</p>
+            </div>
+            <div class="note note-orange rot-3">
+              <span class="badge">skill</span>
+              <p>Godot 4.7 — open world 3D "Lamia Earth Continent Explorer"</p>
+            </div>
+            <span class="dot-marker marker-orange"></span>
+            <span class="dot-marker marker-orange"></span>
+          </div>
+
+          <div class="board-row">
+            <div class="note note-teal rot-2">
+              <span class="badge badge-green">rilis</span>
+              <p>Volume 1 "Shinmetsu no Core" — EPUB3 di NovelToon/MangaToon</p>
+            </div>
+            <div class="note note-purple rot-4">
+              <span class="badge badge-red">urgent</span>
+              <p>Reverse engineering Android APK — mod menu Hybrid Animals</p>
+            </div>
+            <span class="dot-marker marker-yellow"></span>
+          </div>
+
+          <div class="board-row">
+            <div class="note note-lavender rot-1">
+              <p>VTuber desktop app — Aihara, Inochi2D + Ollama + TTS</p>
+            </div>
+            <div class="note note-mint rot-3">
+              <span class="badge">selesai</span>
+              <p>AI CCTV — Flask + OpenCV + MobileNetV2 sci-fi HUD</p>
+            </div>
+            <span class="dot-marker marker-purple"></span>
+          </div>
+
+        </section>
+      </div>
+
+      <div class="style-bar">
+        <span class="style-icon">◇</span>
+        <span class="style-icon active">T</span>
+        <span class="style-icon">⋮</span>
+        <span class="style-icon">‹</span>
+        <div class="style-chip"><div class="chip-title">Sub-title</div><div class="chip-sub">Architects Daughter</div></div>
+        <div class="style-chip"><div class="chip-title">Text</div><div class="chip-sub">Kalam</div></div>
+        <div class="style-chip"><div class="chip-title">Text bold</div><div class="chip-sub">Kalam</div></div>
+        <div class="style-chip fade"><div class="chip-title">Text</div><div class="chip-sub">Kalam</div></div>
+        <span class="help-btn">?</span>
+      </div>
+    </main>
+  </div>
+
+  <!-- ===== PORTFOLIO SECTIONS ===== -->
+  <section id="tentang" class="page-section">
+    <div class="page-inner">
+      <h2 class="section-title">Tentang</h2>
+      <div class="note note-yellow rot-1 static-note"><p>Halo! Gua Wayan Gledy — siswa SMKN 3 Palu jurusan Rekayasa Perangkat Lunak &amp; Game Development, based di Sulawesi Tengah. Suka ngoprek: dari reverse engineering game &amp; APK, bikin tools custom, sampai nulis novel.</p></div>
+        <div class="note note-orange rot-3 static-note">
+      <p>Job Gua Saat ini: Game Development — Penetration Testing — Mencari Cinta sejati — App Development — Graphics Designer</p>
+      </div>
+      <div class="note note-blue rot-3 static-note"><p>Stack yang sering dipake: Python, TypeScript, C++, GDScript, HTML/CSS/JS, smali, JSON. Nyaman kerja lintas platform — dari Linux sampai Android modding.</p></div>
+      <div class="note note-teal rot-3 static-note">
+      <p>Gua Dari kelas 10 Menjabat sebagai Sekretaris di kelas RPL B — Walau terkadang gak becus dan lupain tugas, sampe-sampe ibu bk biasanya ngingetin Gua, Ku harap dengan Informasi ini... (Kata teman, gua lagi bikin tempat doxing diri gua sendiri :v).. ku harap kalian lebih mengenal ku</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyek" class="page-section alt">
+    <div class="page-inner">
+      <h2 class="section-title">Proyek</h2>
+      <div class="grid-notes">
+        <!-- 6 item, akan tampil 2 per baris -->
+        <div class="note note-orange rot-2 static-note">
+          <span class="badge">game dev</span>
+          <p><strong>Lamia Earth Continent Explorer</strong><br />Open-world 3D Android di Godot 4.7, chunk generation, biome system, AI musuh, day/night cycle.</p>
+        </div>
+        <div class="note note-purple rot-1 static-note">
+          <span class="badge badge-red">reverse eng</span>
+          <p><strong>WorldBox .wbax Toolkit</strong><br />Reverse-engineer format save WorldBox, bikin HTML map editor + terrain generator.</p>
+        </div>
+        <div class="note note-teal rot-4 static-note">
+          <span class="badge badge-green">selesai</span>
+          <p><strong>Aihara VTuber App</strong><br />Desktop app Python/Pygame, avatar Inochi2D, integrasi Ollama AI, TTS &amp; lip sync.</p>
+        </div>
+        <div class="note note-lavender rot-2 static-note">
+          <span class="badge">bot</span>
+          <p><strong>Telegram Store Bot</strong><br />TypeScript, Telegraf + Prisma + Midtrans QRIS, sistem toko production-grade.</p>
+        </div>
+        <div class="note note-mint rot-3 static-note">
+          <span class="badge">android</span>
+          <p><strong>Hybrid Animals Mod</strong><br />IL2CPP reverse engineering, mod menu APK custom.</p>
+        </div>
+        <div class="note note-yellow rot-1 static-note">
+          <span class="badge">cctv</span>
+          <p><strong>AI CCTV HUD</strong><br />Flask + OpenCV + MobileNetV2 TFLite, tampilan sci-fi.</p>
+        </div>
+        <div class="note note-blue rot-2 static-note">
+          <span class="badge">AI</span>
+          <p><strong>Liona AI</strong><br />Python + TensorFlow, FineTune Model Qwen Based</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tulisan" class="page-section">
+    <div class="page-inner">
+      <h2 class="section-title">Tulisan</h2>
+      <div class="note note-blue rot-2 static-note wide-note"><span class="badge badge-green">novel</span><p><strong>Shinmetsu no Core</strong> — light novel dark sci-fi/action berbahasa Indonesia. Volume 1 sudah rilis di NovelToon/MangaToon .</p></div>
+      <div class="note note-orange rot-3 static-note wide-note"><span class="badge">konsep</span><p><strong>Parallel</strong> — novel kedua, terinspirasi teori brane SuperString Theory.</p></div>
+    </div>
+  </section>
+
+  <section id="kontak" class="page-section alt">
+    <div class="page-inner">
+      <h2 class="section-title">Kontak</h2>
+      <div class="note note-purple rot-1 static-note"><p>Mau kolab atau ngobrolin proyek? Hubungi gua lewat email atau sosial media di bawah ini.</p></div>
+      <div class="contact-links">
+        <a href="glediglenglesya98@gmail.com" class="contact-chip">📧 Email</a>
+        <a href="https://wa.me/6281241462583" class="contact-chip">💬 WhatsApp</a>
+        <a href="https://wayan-gledi.itch.io/" class="contact-chip">🎮 Itch.io</a>
+        <a href="https://chat.whatsapp.com/LIP8GqlLihQ0bCQoBoqStZ?s=cl&p=a&ilr=0" class="contact-chip">📩 Group Chat</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+      <p>Klarifikasi, gw pake "—" bukan berarti gua pake AI ye, kalau klen mikir gitu artinya klen juga mecut eay sebab itu klen langsung mikir eay karena sama seperti saat kalian selesai di layanin eay</p><br><hr>
+    <p>dibikin di whiteboard, dengan ✎ oleh Wayan Gledy</p>
+  </footer>
+</body>
+</html>
